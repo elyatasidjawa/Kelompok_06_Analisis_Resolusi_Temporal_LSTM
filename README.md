@@ -34,33 +34,29 @@ Sumber dataset:
 
 ## Cara Menjalankan
 
-### 1. Clone Repository
+### 1. Clone repository atau unduh repository ini
 
 ```bash
 git clone https://github.com/elyatasidjawa/Kelompok_06_Analisis_Resolusi_Temporal_LSTM.git
 ```
 
-### 2. Masuk ke Folder Repository
+### 2. Buka folder repository menggunakan Visual Studio Code
+
+### 3. Pastikan Python dan ekstensi Jupyter telah terpasang di VS Code
+
+### 4. Install dependensi yang dibutuhkan melalui terminal VS Code:
 
 ```bash
-cd Kelompok_06_Analisis_Resolusi_Temporal_LSTM
+python -m pip install numpy pandas matplotlib tensorflow scikit-learn
 ```
 
-### 3. Instal Dependensi
+### 5. Buka file notebook berikut:
 
-Pastikan Python telah terinstal, kemudian jalankan perintah berikut:
+kode/eksperimen_lstm_urbanev.ipynb
 
-```bash
-pip install numpy pandas matplotlib tensorflow scikit-learn
-```
+### 6. Pilih Python Interpreter atau Kernel yang telah terpasang dependensi, kemudian jalankan setiap cell notebook secara berurutan menggunakan VS Code
 
-### 4. Jalankan Kode Eksperimen
-
-```bash
-python kode/eksperimen_lstm_urbanev.ipynb
-```
-
-Pastikan file dataset tersedia di dalam folder `dataset` dan nama file sesuai dengan path yang digunakan dalam kode.
+### 7. Pastikan dataset tersedia pada direktori sesuai dengan path yang digunakan dalam kode
 
 ## Dependensi
 
