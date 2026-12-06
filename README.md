@@ -52,7 +52,7 @@ python -m pip install numpy pandas matplotlib tensorflow scikit-learn
 
 ### 5. Buka file notebook berikut:
 
-kode/eksperimen_lstm_urbanev.ipynb
+`kode/eksperimen_lstm_urbanev.ipynb`
 
 ### 6. Pilih Python Interpreter atau Kernel yang telah terpasang dependensi, kemudian jalankan setiap cell notebook secara berurutan menggunakan VS Code
 
