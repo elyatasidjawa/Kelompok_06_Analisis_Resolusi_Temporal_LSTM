@@ -15,9 +15,6 @@ Evaluasi dilakukan menggunakan Mean Absolute Error (MAE), Root Mean Squared Erro
 ```text
 Kelompok_06_Analisis_Resolusi_Temporal_LSTM/
 ├── README.md
-├── dataset/
-│   ├── volume_1_jam.csv
-│   └── volume_5_menit.csv
 └── kode/
     └── eksperimen_lstm_urbanev.ipynb
 ```
@@ -26,9 +23,13 @@ Kelompok_06_Analisis_Resolusi_Temporal_LSTM/
 
 Dataset yang digunakan adalah UrbanEV, yaitu dataset permintaan pengisian kendaraan listrik perkotaan yang berasal dari Shenzhen, Tiongkok.
 
-Dataset mencakup data dari 275 zona pengisian kendaraan listrik dengan resolusi temporal 5 menit dan 1 jam.
+Dataset mencakup data dari 275 zona pengisian kendaraan listrik dengan resolusi temporal 5 menit dan 1 jam, pada periode 1 September 2022 hingga 28 Februari 2023.
 
-Sumber dataset:
+Dataset yang digunakan dalam eksperimen telah melalui tahap pengolahan dan disimpan dalam format CSV. Kedua file dataset dapat diunduh melalui Google Drive berikut:
+
+- [Download Dataset UrbanEV (Google Drive)](https://drive.google.com/drive/folders/1icqdevUCg2Q1I2d4EplsomOrAmN7_HrT?usp=sharing)
+
+Dataset asli dapat diakses melalui sumber berikut:
 
 - [UrbanEV Dataset - Dryad](https://datadryad.org/dataset/doi:10.5061/dryad.np5hqc04z)
 
@@ -44,19 +45,19 @@ git clone https://github.com/elyatasidjawa/Kelompok_06_Analisis_Resolusi_Tempora
 
 ### 3. Pastikan Python dan ekstensi Jupyter telah terpasang di VS Code
 
-### 4. Install dependensi yang dibutuhkan melalui terminal VS Code:
+### 4. Unduh dataset dari Google Drive dan letakkan sesuai path notebook
+
+### 5. Install dependensi yang dibutuhkan melalui terminal VS Code:
 
 ```bash
 python -m pip install numpy pandas matplotlib tensorflow scikit-learn
 ```
 
-### 5. Buka file notebook berikut:
+### 6. Buka file notebook berikut:
 
 `kode/eksperimen_lstm_urbanev.ipynb`
 
-### 6. Pilih Python Interpreter atau Kernel yang telah terpasang dependensi, kemudian jalankan setiap cell notebook secara berurutan menggunakan VS Code
-
-### 7. Pastikan dataset tersedia pada direktori sesuai dengan path yang digunakan dalam kode
+### 7. Pilih Python Interpreter atau Kernel yang telah terpasang dependensi, kemudian jalankan setiap cell notebook secara berurutan menggunakan VS Code
 
 ## Dependensi
 
